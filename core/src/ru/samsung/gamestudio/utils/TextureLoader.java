@@ -14,4 +14,7 @@ public class TextureLoader {
             throw e;
         }
     }
+    public static Texture loadTexture(String path) {
+        return loadTexture(path, TextureLoader.class.getSimpleName());
+    }
 }

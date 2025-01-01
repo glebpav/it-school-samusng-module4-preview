@@ -28,7 +28,6 @@ import ru.samsung.gamestudio.utils.MapManager;
 public class B2WorldManager implements Disposable {
 
     public World world;
-
     public Player player;
 
     private final ArrayList<Actor> actorsList;
@@ -72,14 +71,15 @@ public class B2WorldManager implements Disposable {
 
             if (object.getName().equals(MapObjects.PLAYER.getName())) {
                 player = new Player(world, rect, tileScale);
+                disposablesList.add(player);
             } else if (object.getName().equals(MapObjects.ENEMY.getName())) {
                 Enemy enemy = new Enemy(world, rect, (int) object.getProperties().get("walkLength"), tileScale);
                 actorsList.add(enemy);
+                disposablesList.add(enemy);
             } else {
-                continue;
+                Gdx.app.log("B2WorldManager", "Неизвестный тип объекта: " + object.getName());
             }
 
-            disposablesList.add(player);
         }
 
     }
@@ -97,12 +97,15 @@ public class B2WorldManager implements Disposable {
 
     public List<Actor> getAllActors() {
         List<Actor> actors = new ArrayList<>();
-        actors.add(player);
+        if (player != null) {
+            actors.add(player);
+        }
         actors.addAll(actorsList);
         return actors;
     }
 
     public void clearWorld() {
+        world.dispose();
         world = new World(new Vector2(0, -10), true);
         player = null;
         actorsList.clear();
@@ -115,5 +118,8 @@ public class B2WorldManager implements Disposable {
             disposable.dispose();
         }
         disposablesList.clear();
+        if (world != null) {
+            world.dispose();
+        }
     }
 }
