@@ -1,14 +1,17 @@
 package ru.samsung.gamestudio;
 
+import static ru.samsung.gamestudio.game.GameSettings.SCREEN_HEIGHT;
+import static ru.samsung.gamestudio.game.GameSettings.SCREEN_WIDTH;
+import static ru.samsung.gamestudio.game.GameSettings.SKIN_PATH;
+
 import com.badlogic.gdx.Game;
 import com.badlogic.gdx.Gdx;
 import com.badlogic.gdx.graphics.OrthographicCamera;
 import com.badlogic.gdx.scenes.scene2d.ui.Skin;
+
 import ru.samsung.gamestudio.screens.GameScreen;
 import ru.samsung.gamestudio.screens.MenuScreen;
 import ru.samsung.gamestudio.screens.SettingsScreen;
-
-import static ru.samsung.gamestudio.game.GameSettings.*;
 
 public class MyGdxGame extends Game {
 

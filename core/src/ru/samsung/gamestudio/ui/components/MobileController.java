@@ -1,10 +1,10 @@
 package ru.samsung.gamestudio.ui.components;
 
+import static ru.samsung.gamestudio.game.GameSettings.SCREEN_WIDTH;
+
 import com.badlogic.gdx.scenes.scene2d.ui.Button;
 import com.badlogic.gdx.scenes.scene2d.ui.Skin;
 import com.badlogic.gdx.scenes.scene2d.ui.Table;
-
-import static ru.samsung.gamestudio.game.GameSettings.SCREEN_WIDTH;
 
 public class MobileController extends Table {
 

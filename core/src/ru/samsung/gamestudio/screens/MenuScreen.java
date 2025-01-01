@@ -3,6 +3,7 @@ package ru.samsung.gamestudio.screens;
 import com.badlogic.gdx.Gdx;
 import com.badlogic.gdx.scenes.scene2d.InputEvent;
 import com.badlogic.gdx.scenes.scene2d.utils.ClickListener;
+
 import ru.samsung.gamestudio.MyGdxGame;
 import ru.samsung.gamestudio.ui.screens.MenuUi;
 import ru.samsung.gamestudio.utils.Level;

@@ -1,13 +1,13 @@
 package ru.samsung.gamestudio.utils;
 
+import static ru.samsung.gamestudio.game.GameSettings.SCREEN_HEIGHT;
+
 import com.badlogic.gdx.Gdx;
 import com.badlogic.gdx.maps.MapProperties;
 import com.badlogic.gdx.maps.tiled.TiledMap;
 import com.badlogic.gdx.maps.tiled.TmxMapLoader;
 import com.badlogic.gdx.utils.Disposable;
 import com.badlogic.gdx.utils.GdxRuntimeException;
-
-import static ru.samsung.gamestudio.game.GameSettings.SCREEN_HEIGHT;
 
 public class MapManager implements Disposable {
 

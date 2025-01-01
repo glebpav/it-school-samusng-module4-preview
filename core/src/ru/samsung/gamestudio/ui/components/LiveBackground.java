@@ -1,5 +1,11 @@
 package ru.samsung.gamestudio.ui.components;
 
+import static ru.samsung.gamestudio.game.GameResources.BACKGROUND_IMAGE_PATH;
+import static ru.samsung.gamestudio.game.GameResources.BIT_CLOUD_IMAGE_PATH;
+import static ru.samsung.gamestudio.game.GameResources.REFLECTIONS_TILESET_PATH;
+import static ru.samsung.gamestudio.game.GameSettings.SCREEN_HEIGHT;
+import static ru.samsung.gamestudio.game.GameSettings.SCREEN_WIDTH;
+
 import com.badlogic.gdx.graphics.Texture;
 import com.badlogic.gdx.graphics.g2d.Animation;
 import com.badlogic.gdx.graphics.g2d.Batch;
@@ -9,10 +15,6 @@ import com.badlogic.gdx.scenes.scene2d.ui.Image;
 import com.badlogic.gdx.scenes.scene2d.utils.Drawable;
 import com.badlogic.gdx.utils.Array;
 import com.badlogic.gdx.utils.Disposable;
-
-import static ru.samsung.gamestudio.game.GameResources.*;
-import static ru.samsung.gamestudio.game.GameSettings.SCREEN_HEIGHT;
-import static ru.samsung.gamestudio.game.GameSettings.SCREEN_WIDTH;
 
 import ru.samsung.gamestudio.utils.TextureLoader;
 

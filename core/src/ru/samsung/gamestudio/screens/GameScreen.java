@@ -1,5 +1,8 @@
 package ru.samsung.gamestudio.screens;
 
+import static ru.samsung.gamestudio.game.GameSettings.SCREEN_HEIGHT;
+import static ru.samsung.gamestudio.game.GameSettings.SCREEN_WIDTH;
+
 import com.badlogic.gdx.Gdx;
 import com.badlogic.gdx.Input;
 import com.badlogic.gdx.maps.tiled.renderers.OrthoCachedTiledMapRenderer;
@@ -7,15 +10,13 @@ import com.badlogic.gdx.scenes.scene2d.Actor;
 import com.badlogic.gdx.scenes.scene2d.Stage;
 import com.badlogic.gdx.utils.ScreenUtils;
 import com.badlogic.gdx.utils.viewport.FitViewport;
+
 import ru.samsung.gamestudio.MyGdxGame;
 import ru.samsung.gamestudio.ui.components.LiveBackground;
 import ru.samsung.gamestudio.ui.screens.GameUi;
 import ru.samsung.gamestudio.utils.Level;
 import ru.samsung.gamestudio.utils.MapManager;
 import ru.samsung.gamestudio.world.B2WorldManager;
-
-import static ru.samsung.gamestudio.game.GameSettings.SCREEN_HEIGHT;
-import static ru.samsung.gamestudio.game.GameSettings.SCREEN_WIDTH;
 
 public class GameScreen extends BaseScreen {
 

@@ -1,5 +1,9 @@
 package ru.samsung.gamestudio.objects.characters;
 
+import static ru.samsung.gamestudio.game.GameSettings.PLAYER_BIT;
+import static ru.samsung.gamestudio.game.GameSettings.PLAYER_LIVES;
+import static ru.samsung.gamestudio.game.GameSettings.SCALE;
+
 import com.badlogic.gdx.graphics.Texture;
 import com.badlogic.gdx.graphics.g2d.Animation;
 import com.badlogic.gdx.graphics.g2d.TextureRegion;
@@ -10,11 +14,10 @@ import com.badlogic.gdx.physics.box2d.World;
 import com.badlogic.gdx.scenes.scene2d.utils.TextureRegionDrawable;
 import com.badlogic.gdx.utils.Array;
 import com.badlogic.gdx.utils.Disposable;
+
 import ru.samsung.gamestudio.game.GameResources;
 import ru.samsung.gamestudio.objects.PhysicalObject;
 import ru.samsung.gamestudio.utils.TextureLoader;
-
-import static ru.samsung.gamestudio.game.GameSettings.*;
 
 public class Player extends PhysicalActor implements Disposable {
 

@@ -1,6 +1,7 @@
 package ru.samsung.gamestudio.objects.characters;
 
 import com.badlogic.gdx.scenes.scene2d.ui.Image;
+
 import ru.samsung.gamestudio.objects.PhysicalObject;
 
 public class PhysicalActor extends Image {

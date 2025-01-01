@@ -1,5 +1,12 @@
 package ru.samsung.gamestudio.world;
 
+import static ru.samsung.gamestudio.game.GameSettings.POSITION_ITERATIONS;
+import static ru.samsung.gamestudio.game.GameSettings.STEP_TIME;
+import static ru.samsung.gamestudio.game.GameSettings.VELOCITY_ITERATIONS;
+import static ru.samsung.gamestudio.objects.MapLayers.ACTOR;
+import static ru.samsung.gamestudio.objects.MapLayers.FLOOR;
+import static ru.samsung.gamestudio.objects.MapLayers.WALL;
+
 import com.badlogic.gdx.Gdx;
 import com.badlogic.gdx.maps.objects.RectangleMapObject;
 import com.badlogic.gdx.math.Rectangle;
@@ -8,17 +15,15 @@ import com.badlogic.gdx.physics.box2d.Box2D;
 import com.badlogic.gdx.physics.box2d.World;
 import com.badlogic.gdx.scenes.scene2d.Actor;
 import com.badlogic.gdx.utils.Disposable;
+
+import java.util.ArrayList;
+import java.util.List;
+
 import ru.samsung.gamestudio.objects.MapObjects;
 import ru.samsung.gamestudio.objects.characters.Enemy;
 import ru.samsung.gamestudio.objects.characters.Player;
 import ru.samsung.gamestudio.objects.wrappers.StaticBlock;
 import ru.samsung.gamestudio.utils.MapManager;
-
-import java.util.ArrayList;
-import java.util.List;
-
-import static ru.samsung.gamestudio.game.GameSettings.*;
-import static ru.samsung.gamestudio.objects.MapLayers.*;
 
 public class B2WorldManager implements Disposable {
 
