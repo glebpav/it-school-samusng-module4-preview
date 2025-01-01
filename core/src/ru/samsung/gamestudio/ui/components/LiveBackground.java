@@ -128,4 +128,8 @@ public class LiveBackground extends Group implements Disposable {
         smallReflectionAnimation.getKeyFrame(0).getTexture().dispose();
         bigReflectionAnimation.getKeyFrame(0).getTexture().dispose();
     }
+
+    public void resetAnimationTimer() {
+        timer = 0;
+    }
 }

@@ -133,4 +133,9 @@ public class Enemy extends PhysicalActor implements Disposable {
     public void dispose() {
         idleAnimation.getKeyFrame(0).getTexture().dispose();
     }
+
+    public void resetState() {
+        state = State.IDLE;
+        timer = 0;
+    }
 }

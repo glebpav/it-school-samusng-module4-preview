@@ -16,4 +16,13 @@ public class MemoryManager {
         return preferences.getBoolean(levelName + "-state", false);
     }
 
+    public static void clearLevelState(String levelName) {
+        preferences.remove(levelName + "-state");
+        preferences.flush();
+    }
+
+    public static void clearAllStates() {
+        preferences.clear();
+        preferences.flush();
+    }
 }
